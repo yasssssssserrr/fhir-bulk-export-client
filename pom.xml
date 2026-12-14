@@ -13,7 +13,7 @@
     <properties>
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <hapi.fhir.version>9.0.0</hapi.fhir.version>
+        <hapi.fhir.version>9.0.1</hapi.fhir.version>
         <nimbus.version>10.11</nimbus.version>
         <exec.mainClass>de.ibourk.fhir.bulk.Cli</exec.mainClass>
     </properties>
